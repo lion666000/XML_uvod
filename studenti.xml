@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<studenti>
+    <student>
+        <jmeno>Jan</jmeno>
+        <vek>18</vek>
+    </student>
+    <student>
+        <jmeno>Eva</jmeno>
+        <vek>19</vek>
+    </student>
+</studenti>
